@@ -7,7 +7,7 @@
 <p>
   <a href="https://nightshift-psx-demo.netlify.app"><img src="https://img.shields.io/badge/Live%203D%20Showroom-D9822B?style=flat-square" alt="Live 3D Showroom"/></a>
   <a href="https://ihyaabrar.itch.io/nightshift-psx-60-modular-horror-assets"><img src="https://img.shields.io/badge/Full%2060--Asset%20Pack-FA5C5C?style=flat-square&logo=itch.io&logoColor=white" alt="itch.io Full Pack"/></a>
-  <a href="https://ihyaabrar.gumroad.com/l/nightshift-psx-modular-horror-pack"><img src="https://img.shields.io/badge/Gumroad%20(%2412%20%2F%20%2424)-111618?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Full Pack"/></a>
+  <a href="https://ihyaabrar.gumroad.com/l/nightshift-psx-modular-horror-pack"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Full Pack"/></a>
 </p>
 
 </div>
@@ -26,8 +26,8 @@ Every `.glb` embeds its procedural PNG texture using `NEAREST` filtering (`magFi
 
 ## Get the Full 60-Asset Pack + Shaders
 - **Interactive 3D Showroom:** https://nightshift-psx-demo.netlify.app
-- **Full Pack on itch.io (`$12` Indie / `$24` Studio + Rust Source):** https://ihyaabrar.itch.io/nightshift-psx-60-modular-horror-assets
-- **Full Pack on Gumroad (`$12` / `$24`, use `LAUNCH30` for 30% off):** https://ihyaabrar.gumroad.com/l/nightshift-psx-modular-horror-pack
+- **Full Pack on itch.io (Indie & Studio + Rust Source):** https://ihyaabrar.itch.io/nightshift-psx-60-modular-horror-assets
+- **Full Pack on Gumroad:** https://ihyaabrar.gumroad.com/l/nightshift-psx-modular-horror-pack
 - **Free Sample Download Page:** https://ihyaabrar.itch.io/nightshift-psx-free-12-assets
 
 ## License
